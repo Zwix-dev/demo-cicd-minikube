@@ -1,0 +1,13 @@
+{
+  "name": "demo-cicd-minikube",
+  "version" : "1.1.0",
+  "description": "Demo ci/cd avec github action et minikube",
+  "main" : "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Test ok\""
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
